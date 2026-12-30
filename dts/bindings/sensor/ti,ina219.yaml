@@ -12,9 +12,9 @@ properties:
     type: int
     required: true
     description: |
-      Current LSB in microAmpere
-      Current LSB = max expected current [A] / 2^15
-      example: 100 -> ~3A
+      Current LSB in units of 10 uA, despite the property name.
+      Value = (max expected current [A] / 2^15) / 10 uA
+      example: 10 -> 100 uA per bit -> ~3.3 A maximum
   shunt-milliohm:
     type: int
     required: true
