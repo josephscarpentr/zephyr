@@ -20,7 +20,8 @@
 		compatible = "ti,ina219";
 		reg = <0x41>;
 		shunt-milliohm = <100>;
-		lsb-microamp = <100>;
+		/* lsb-microamp is in units of 10 uA */
+		lsb-microamp = <10>;
 		power-domains = <&wisblock_3v3_s>;
 	};
 };

@@ -17,7 +17,8 @@
 		compatible = "ti,ina219";
 		reg = <0x40>;
 		shunt-milliohm = <100>;
-		lsb-microamp = <200>;
+		/* lsb-microamp is in units of 10 uA */
+		lsb-microamp = <20>;
 		status = "okay";
 	};
 };
